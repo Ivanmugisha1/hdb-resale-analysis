@@ -1,0 +1,17 @@
+# Data files (download the raw data yourself; the notebook creates the cleaned file)
+data/*.csv
+
+# Jupyter and Python temporary files
+.ipynb_checkpoints/
+__pycache__/
+
+# Virtual environments and secrets
+.venv/
+venv/
+.env
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
